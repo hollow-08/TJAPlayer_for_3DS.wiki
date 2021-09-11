@@ -1,1 +1,1 @@
-Welcome to the BetterTJAPlayer_for_3DS wiki!
+Welcome to the BetterTJAPlayer for 3DS wiki! You can see tutorials and resources below.
